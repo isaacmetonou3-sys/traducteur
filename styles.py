@@ -1,6 +1,6 @@
 le_style = """
             QMainWindow {
-                background-color: #007acc;
+                background-color: #0098ff;
             }
             QPushButton {
                 background-color: #007acc;
